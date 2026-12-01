@@ -1,10 +1,10 @@
 [
   {
     "repo": "VoidCrowned/spicetify-pantry",
-    "kind": "pr",
-    "ref": "#61",
-    "url": "https://github.com/VoidCrowned/spicetify-pantry/pull/61",
-    "at": "2026-11-28T20:37:04Z"
+    "kind": "push",
+    "ref": "75a6073",
+    "url": "https://github.com/VoidCrowned/spicetify-pantry/commit/75a6073441837f8f7872b53f78ffe9ceae2e027f",
+    "at": "2026-11-28T20:37:06Z"
   },
   {
     "repo": "VoidCrowned/job-search-tool",
