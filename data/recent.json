@@ -1,17 +1,17 @@
 [
   {
+    "repo": "VoidCrowned/spicetify-pantry",
+    "kind": "pr",
+    "ref": "#66",
+    "url": "https://github.com/VoidCrowned/spicetify-pantry/pull/66",
+    "at": "2026-12-02T17:29:21Z"
+  },
+  {
     "repo": "VoidCrowned/job-search-tool",
     "kind": "push",
     "ref": "31410ef",
     "url": "https://github.com/VoidCrowned/job-search-tool/commit/31410ef85f31bc82eb3fc036f09e6b59a15a10dc",
     "at": "2026-12-01T15:26:51Z"
-  },
-  {
-    "repo": "VoidCrowned/spicetify-pantry",
-    "kind": "push",
-    "ref": "79731ef",
-    "url": "https://github.com/VoidCrowned/spicetify-pantry/commit/79731efe132a9e086c69a0fcd9ea3d2bac4864dd",
-    "at": "2026-12-01T08:48:17Z"
   },
   {
     "repo": "VoidCrowned/ls-colours-config",
