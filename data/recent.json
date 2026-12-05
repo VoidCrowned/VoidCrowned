@@ -2,22 +2,22 @@
   {
     "repo": "VoidCrowned/spicetify-pantry",
     "kind": "pr",
-    "ref": "#66",
-    "url": "https://github.com/VoidCrowned/spicetify-pantry/pull/66",
-    "at": "2026-12-02T17:29:21Z"
+    "ref": "#68",
+    "url": "https://github.com/VoidCrowned/spicetify-pantry/pull/68",
+    "at": "2026-12-05T17:26:08Z"
   },
   {
     "repo": "VoidCrowned/job-search-tool",
-    "kind": "push",
-    "ref": "31410ef",
-    "url": "https://github.com/VoidCrowned/job-search-tool/commit/31410ef85f31bc82eb3fc036f09e6b59a15a10dc",
-    "at": "2026-12-01T15:26:51Z"
+    "kind": "pr",
+    "ref": "#138",
+    "url": "https://github.com/VoidCrowned/job-search-tool/pull/138",
+    "at": "2026-12-05T14:23:11Z"
   },
   {
-    "repo": "VoidCrowned/ls-colours-config",
+    "repo": "VoidCrowned/spicetify-gradient-bars",
     "kind": "pr",
-    "ref": "#13",
-    "url": "https://github.com/VoidCrowned/ls-colours-config/pull/13",
-    "at": "2026-11-24T15:56:54Z"
+    "ref": "#19",
+    "url": "https://github.com/VoidCrowned/spicetify-gradient-bars/pull/19",
+    "at": "2026-12-05T14:16:06Z"
   }
 ]
