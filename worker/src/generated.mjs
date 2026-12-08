@@ -2,7 +2,7 @@
 export default {
   "theme": {
     "bg": "#0a0514",
-    "bar": "#0f081f",
+    "bar": "#1a0d33",
     "border": "#2a2550",
     "dots": [
       "#6235ff",
