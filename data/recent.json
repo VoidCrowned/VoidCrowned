@@ -1,5 +1,12 @@
 [
   {
+    "repo": "VoidCrowned/job-search-tool",
+    "kind": "pr",
+    "ref": "#142",
+    "url": "https://github.com/VoidCrowned/job-search-tool/pull/142",
+    "at": "2026-12-08T10:42:25Z"
+  },
+  {
     "repo": "VoidCrowned/spicetify-theme-the-void",
     "kind": "pr",
     "ref": "#30",
@@ -12,12 +19,5 @@
     "ref": "#7",
     "url": "https://github.com/VoidCrowned/spicetify-theme-void/pull/7",
     "at": "2026-12-07T13:35:22Z"
-  },
-  {
-    "repo": "VoidCrowned/spicetify-gradient-bars",
-    "kind": "pr",
-    "ref": "#32",
-    "url": "https://github.com/VoidCrowned/spicetify-gradient-bars/pull/32",
-    "at": "2026-12-07T12:51:01Z"
   }
 ]
