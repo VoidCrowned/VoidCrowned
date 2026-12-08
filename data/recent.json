@@ -1,5 +1,12 @@
 [
   {
+    "repo": "VoidCrowned/spicetify-theme-the-void",
+    "kind": "pr",
+    "ref": "#30",
+    "url": "https://github.com/VoidCrowned/spicetify-theme-the-void/pull/30",
+    "at": "2026-12-07T19:59:30Z"
+  },
+  {
     "repo": "VoidCrowned/spicetify-theme-void",
     "kind": "pr",
     "ref": "#7",
@@ -12,12 +19,5 @@
     "ref": "#32",
     "url": "https://github.com/VoidCrowned/spicetify-gradient-bars/pull/32",
     "at": "2026-12-07T12:51:01Z"
-  },
-  {
-    "repo": "VoidCrowned/spicetify-pantry",
-    "kind": "push",
-    "ref": "5c097e4",
-    "url": "https://github.com/VoidCrowned/spicetify-pantry/commit/5c097e4f26770ea44eb5c932adcb4ca9669a237d",
-    "at": "2026-12-06T15:09:32Z"
   }
 ]
