@@ -1,10 +1,17 @@
 [
   {
-    "repo": "VoidCrowned/spicetify-pantry",
+    "repo": "VoidCrowned/spicetify-theme-the-void",
     "kind": "pr",
-    "ref": "#74",
-    "url": "https://github.com/VoidCrowned/spicetify-pantry/pull/74",
-    "at": "2026-12-08T10:42:32Z"
+    "ref": "#41",
+    "url": "https://github.com/VoidCrowned/spicetify-theme-the-void/pull/41",
+    "at": "2026-12-08T19:43:10Z"
+  },
+  {
+    "repo": "VoidCrowned/spicetify-pantry",
+    "kind": "push",
+    "ref": "5e4b287",
+    "url": "https://github.com/VoidCrowned/spicetify-pantry/commit/5e4b2870a1f766331aad3b3cd0e3d635bb0165ac",
+    "at": "2026-12-08T16:04:13Z"
   },
   {
     "repo": "VoidCrowned/job-search-tool",
@@ -12,12 +19,5 @@
     "ref": "#142",
     "url": "https://github.com/VoidCrowned/job-search-tool/pull/142",
     "at": "2026-12-08T10:42:25Z"
-  },
-  {
-    "repo": "VoidCrowned/spicetify-theme-the-void",
-    "kind": "push",
-    "ref": "94e2fb3",
-    "url": "https://github.com/VoidCrowned/spicetify-theme-the-void/commit/94e2fb380b55552c7b295bd371da5c20cf7da193",
-    "at": "2026-12-07T19:59:32Z"
   }
 ]
