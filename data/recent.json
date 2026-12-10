@@ -1,17 +1,17 @@
 [
   {
+    "repo": "VoidCrowned/spicetify-theme-the-void",
+    "kind": "pr",
+    "ref": "#90",
+    "url": "https://github.com/VoidCrowned/spicetify-theme-the-void/pull/90",
+    "at": "2026-12-10T22:47:36Z"
+  },
+  {
     "repo": "spicetify/cli",
     "kind": "pr",
     "ref": "#4084",
     "url": "https://github.com/spicetify/cli/pull/4084",
     "at": "2026-12-09T17:53:51Z"
-  },
-  {
-    "repo": "VoidCrowned/spicetify-theme-the-void",
-    "kind": "pr",
-    "ref": "#71",
-    "url": "https://github.com/VoidCrowned/spicetify-theme-the-void/pull/71",
-    "at": "2026-12-09T17:05:47Z"
   },
   {
     "repo": "VoidCrowned/spicetify-pantry",
