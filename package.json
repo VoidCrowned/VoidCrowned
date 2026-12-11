@@ -7,7 +7,8 @@
   "scripts": {
     "build": "node generate.mjs",
     "check": "node generate.mjs --check",
-    "preview": "node generate.mjs --offline --preview"
+    "preview": "node generate.mjs --offline --preview",
+    "worker-check": "node scripts/worker-check.mjs"
   },
   "devDependencies": {
     "fontkit": "^3.0.0",

@@ -27,7 +27,7 @@ async function currentTrack() {
 }
 
 export default {
-  async fetch() {
+  async fetch(_request, env) {
     const track = await currentTrack();
     const idle = data.idle[Math.floor(Math.random() * data.idle.length)];
     const rows = nowRows(data.font, track, idle);
@@ -45,6 +45,8 @@ export default {
         'content-type': 'image/svg+xml; charset=utf-8',
         'cache-control': 'no-cache, max-age=0, must-revalidate',
         'access-control-allow-origin': '*',
+        // Build fingerprint from scripts/worker-check.mjs, set at deploy time.
+        'x-build': env?.BUILD ?? 'dev',
       },
     });
   },
