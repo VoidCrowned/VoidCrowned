@@ -41,21 +41,33 @@ Times are coarse on purpose (`today` for anything under 24 hours, then `3 d ago`
 ## The Action
 
 `.github/workflows/update.yml` runs hourly, on manual dispatch, and on pushes to the config or the script. It commits only when files changed.
+Afterwards it deploys the Worker if the live one is out of date (see below).
 After 45 days without any commit it pushes an empty one, because GitHub switches scheduled workflows off after 60 quiet days.
 
 ## Now playing (Cloudflare Worker)
 
 `worker/` answers with a live SVG strip. It asks [Lanyard](https://github.com/Phineas/lanyard) for my Discord presence and shows the Spotify track, or a random idle line from `config.json`. No Spotify app needed.
 
-Deploy:
+The Action deploys it. `scripts/worker-check.mjs` hashes every file that goes into the Worker (`worker/src/*`, `lib/strip.mjs`, `worker/wrangler.toml`) into a fingerprint. The Worker is deployed with `--var BUILD:<fingerprint>` and returns it in its `x-build` header. After every run the Action compares the two, deploys if they differ, then waits until the live Worker matches.
+`node scripts/worker-check.mjs` prints the same comparison as JSON (`"match": true` means up to date).
+
+Set up the deploy once:
+
+1. Cloudflare dashboard → My Profile → API Tokens → Create Token → template "Edit Cloudflare Workers" → Create
+2. Note the account ID from Workers & Pages (right-hand column)
+3. GitHub repo → Settings → Secrets and variables → Actions → New repository secret: `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`
+4. Actions → Refresh README → Run workflow
+
+Without these secrets the Action skips the deploy with a notice.
+
+First setup or manual deploy:
 
 1. `cd worker`
 2. `npx wrangler login` (opens the browser)
-3. `npx wrangler deploy` and copy the `https://voidcrowned-now.<something>.workers.dev` URL it prints
+3. `npx wrangler deploy --var "BUILD:$(node ../scripts/worker-check.mjs --fingerprint)"` and copy the `https://voidcrowned-now.<something>.workers.dev` URL it prints
 4. Put that URL into `nowPlaying.workerUrl` in `config.json`
 5. `cd .. && node generate.mjs`, commit, push
 
 While `workerUrl` is empty, the README shows a static placeholder strip instead.
-After changing colours, font or idle lines, run `node generate.mjs` and deploy the Worker again: it reads them from `worker/src/generated.mjs`.
 
 Alternatives I didn't build: Last.fm's recent-tracks API, or the Spotify Web API with a refresh token.
