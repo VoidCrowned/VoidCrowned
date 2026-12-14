@@ -1,10 +1,10 @@
 [
   {
     "repo": "VoidCrowned/spicetify-theme-the-void",
-    "kind": "push",
-    "ref": "105fa5a",
-    "url": "https://github.com/VoidCrowned/spicetify-theme-the-void/commit/105fa5af1710a3328b32be3ea5da98eaf4c2fb77",
-    "at": "2026-12-11T20:53:48Z"
+    "kind": "pr",
+    "ref": "#126",
+    "url": "https://github.com/VoidCrowned/spicetify-theme-the-void/pull/126",
+    "at": "2026-12-14T00:09:03Z"
   },
   {
     "repo": "spicetify/cli",
