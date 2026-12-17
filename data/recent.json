@@ -8,10 +8,10 @@
   },
   {
     "repo": "VoidCrowned/spicetify-theme-the-void",
-    "kind": "pr",
-    "ref": "#145",
-    "url": "https://github.com/VoidCrowned/spicetify-theme-the-void/pull/145",
-    "at": "2026-12-15T21:06:35Z"
+    "kind": "push",
+    "ref": "5ac946e",
+    "url": "https://github.com/VoidCrowned/spicetify-theme-the-void/commit/5ac946e198ec69059bcbd43c6b8c8e6532f9ae9c",
+    "at": "2026-12-15T21:06:36Z"
   },
   {
     "repo": "VoidCrowned/spicetify-pantry",
